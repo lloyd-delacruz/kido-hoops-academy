@@ -7,6 +7,29 @@ import { highlightVideo } from "@/lib/media";
 export default function HighlightVideo({ label }: { label: string }) {
   const ref = useRef<HTMLVideoElement>(null);
   const [playing, setPlaying] = useState(false);
+  const [near, setNear] = useState(false);
+
+  // The clip sits far below the fold: only attach the poster image once the
+  // card is close to the viewport, so it doesn't compete with the hero on load.
+  useEffect(() => {
+    const v = ref.current;
+    if (!v) return;
+    if (!("IntersectionObserver" in window)) {
+      setNear(true);
+      return;
+    }
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (e.isIntersecting) {
+          setNear(true);
+          io.disconnect();
+        }
+      },
+      { rootMargin: "800px 0px" }
+    );
+    io.observe(v);
+    return () => io.disconnect();
+  }, []);
 
   useEffect(() => {
     const v = ref.current;
@@ -39,7 +62,7 @@ export default function HighlightVideo({ label }: { label: string }) {
       <video
         ref={ref}
         src={highlightVideo.src}
-        poster={highlightVideo.poster}
+        poster={near ? highlightVideo.poster : undefined}
         muted
         loop
         playsInline
