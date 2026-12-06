@@ -44,7 +44,8 @@ export const organizationLd = {
   sport: "Basketball",
   email: site.contact.email ?? undefined,
   telephone: site.contact.phoneHref,
-  priceRange: "$$",
+  // Published prices only: $50/hour up to the $1,200 group package.
+  priceRange: `${programs.map((p) => p.price).sort((a, b) => Number(a.replace(/[$,]/g, "")) - Number(b.replace(/[$,]/g, ""))).join("–")}`,
   currenciesAccepted: "USD",
   paymentAccepted: "Venmo, Zelle",
   slogan: site.philosophy,
