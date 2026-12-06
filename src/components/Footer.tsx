@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="container">
         <div className="footer-grid">
           <div className="footer-brand">
-            <Logo width={120} />
+            <Logo width={120} lazy />
             <p>
               Youth basketball skills training in {site.city}, {site.regionCode} with former professional player Coach
               Kido Cabrera.

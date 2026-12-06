@@ -71,6 +71,8 @@ export const highlightVideo = {
 };
 
 export const logo = {
+  base: "/assets/logo/kido-hoops-academy-logo",
+  widths: [160, 320, 640],
   src: "/assets/logo/kido-hoops-academy-logo-320.webp",
   png: "/assets/logo/kido-hoops-academy-logo-320.png",
   w: 320,

@@ -23,8 +23,8 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="container site-header__inner">
-        <Link href="/" className="brand" aria-label="Kido Hoops Academy — home">
-          <Logo width={52} />
+        <Link href="/" className="brand">
+          <Logo width={52} alt="" />
           <span className="brand__word">
             Kido Hoops
             <small>Academy · LA</small>
