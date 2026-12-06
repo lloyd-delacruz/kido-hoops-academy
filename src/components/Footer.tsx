@@ -53,8 +53,10 @@ export default function Footer() {
         <div className="footer-bottom">
           <span>
             © {new Date().getFullYear()} {site.name}. All rights reserved.{" "}
-            <span aria-hidden="true">·</span>{" "}
-            <a href="https://www.websitegemms.com/work/kido-hoops-academy/">Website by Website Gemms</a>
+            <span className="nowrap">
+              <span aria-hidden="true">·</span>{" "}
+              <a href="https://www.websitegemms.com/work/kido-hoops-academy/">Website by Website Gemms</a>
+            </span>
           </span>
           <span>Some photos courtesy of <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a>. Gather your group. Train with Coach Kido.</span>
         </div>
