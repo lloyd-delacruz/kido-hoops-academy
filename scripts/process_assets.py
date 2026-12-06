@@ -81,7 +81,7 @@ alpha = np.clip((d - 22) / 40, 0, 1) * 255
 rgba = np.dstack([la, alpha]).astype(np.uint8)
 t = Image.fromarray(rgba, "RGBA")
 t.save(OUT / "logo" / "kido-hoops-academy-logo.png", optimize=True)
-for w in (160, 320, 640):
+for w in (120, 160, 320, 640):  # 120 = header logo at 52px CSS on ~2x screens
     tt = t.resize((w, round(t.height * w / t.width)), Image.LANCZOS)
     tt.save(OUT / "logo" / f"kido-hoops-academy-logo-{w}.webp", "WEBP", quality=90, method=6)
     tt.save(OUT / "logo" / f"kido-hoops-academy-logo-{w}.png", optimize=True)
