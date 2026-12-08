@@ -55,7 +55,11 @@ export default function Footer() {
             © {new Date().getFullYear()} {site.name}. All rights reserved.{" "}
             <span className="nowrap">
               <span aria-hidden="true">·</span>{" "}
-              <a href="https://www.websitegemms.com/work/kido-hoops-academy/">Website by Website Gemms</a>
+              <a href="https://www.dyollabs.com" target="_blank" rel="noopener" aria-label="Website by DYOL Digital Labs" style={{ display: "inline-flex", alignItems: "center", gap: 6, verticalAlign: "middle" }}>
+                Website by
+                <svg viewBox="0 0 32 32" width="14" height="14" aria-hidden="true" focusable="false" style={{ display: "inline-block", flex: "none" }}><path fillRule="evenodd" d="M6 4h9.5C23 4 28 9.4 28 16s-5 12-12.5 12H6zM21 16a5.5 5.5 0 1 0-11 0a5.5 5.5 0 1 0 11 0z" fill="currentColor" /><circle cx="15.5" cy="16" r="3" fill="#14a3b4" /></svg>
+                <strong>DYOL Digital Labs</strong>
+              </a>
             </span>
           </span>
           <span>Some photos courtesy of <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a>. Gather your group. Train with Coach Kido.</span>
